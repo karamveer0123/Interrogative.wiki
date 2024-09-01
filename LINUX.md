@@ -43,3 +43,41 @@ Ans: Normal Mode: Default mode for navigation and manipulation of text.
 Insert Mode: For inserting text into the document. Entered by pressing i from normal mode.
 Visual Mode: For selecting text. Entered by pressing v from normal mode.
 Command-Line Mode: For executing commands. Entered by pressing : from normal mode.
+
+## Ques. Which of the following vi commands is generally used to delete the current line?
+Ans:- The command to delete the current line in vi or vim is dd.
+
+## Ques. What is the pwd command?
+Ans:- The pwd (print working directory) command displays the current directory path you are working in.
+
+## Ques. Name some Filtering Commands?
+Ans:- grep: Searches for patterns in files.
+awk: A powerful text processing language.
+sed: Stream editor for filtering and transforming text.
+cut: Removes sections from each line of files.
+
+## Ques. Name the directory that contains configuration files in Linux.
+Ans:- The /etc directory contains system-wide configuration files.
+
+## Ques. Maximum size (in bytes) of the filename in Linux can be?
+Ans:- The maximum size of a filename in Linux is typically 255 bytes.
+
+## Ques. What should be the first line of shell script?
+Ans:- The first line of a shell script should be the shebang line: #!/bin/bash (or another shell path, depending on which shell you are using). This line specifies the interpreter to be used for executing the script.
+
+## Ques. what is the command to list running processes in Linux?
+Ans:- The ps command is used to list running processes. For a more comprehensive view, you can use ps aux or top.
+
+## Ques. Tell me some commands with their usecase?
+Ans:- ls: Lists directory contents.
+cd: Changes the current directory.
+cp: Copies files or directories.
+mv: Moves or renames files or directories.
+rm: Removes files or directories.
+chmod: Changes file permissions.
+chown: Changes file ownership.
+find: Searches for files and directories.
+tar: Archives files.
+df: Displays disk space usage.
+free: Shows memory usage.
+
