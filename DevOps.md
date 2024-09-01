@@ -29,6 +29,7 @@ Faster Time to Market: DevOps practices enable rapid development and deployment 
 **Risk Management:** Frequent and smaller updates reduce the risk of large-scale failures and make troubleshooting easier.
 
 ## Ques. Mention the key aspects or principle behind DevOps?
+
 **Collaboration:** Encourages improved communication and collaboration between development and operations teams.
 
 **Automation:** Automates repetitive tasks such as building, testing, and deployment to increase efficiency and consistency.
@@ -47,28 +48,43 @@ Faster Time to Market: DevOps practices enable rapid development and deployment 
 **Source Control:**
 
 **Git:** A distributed version control system.
+
 **GitHub/GitLab/Bitbucket:** Platforms for hosting Git repositories with collaboration features.
+
 **Continuous Integration/Continuous Delivery (CI/CD):**
 
 **Jenkins:** An open-source automation server for building, testing, and deploying code.
+
 **CircleCI:** A cloud-based CI/CD tool.
+
 **GitLab CI:** Integrated CI/CD in GitLab.
+
 **Configuration Management:**
 
 **Ansible:** An open-source tool for automating configuration management and application deployment.
+
 **Chef:** Automates infrastructure configuration and management.
+
 **Puppet:** Manages and automates infrastructure provisioning.
+
 **Containerization and Orchestration:**
 
 **Docker:** A platform for developing, shipping, and running applications in containers.
+
 **Kubernetes:** An open-source system for automating the deployment, scaling, and management of containerized applications.
+
 **Monitoring and Logging:**
 
 **Prometheus:** A monitoring and alerting toolkit.
+
 **Grafana:** A tool for visualizing time-series data and monitoring.
+
 **ELK Stack (Elasticsearch, Logstash, Kibana):** A suite for searching, analyzing, and visualizing log data.
+
 **Infrastructure as Code (IaC):**
 
 **Terraform:** An open-source tool for building, changing, and versioning infrastructure safely and efficiently.
+
 **AWS CloudFormation:** An AWS service that provides a common language for describing and provisioning all infrastructure resources.
+
 These tools and principles work together to enable efficient and reliable software development and operations, aligning with the goals of DevOps.
