@@ -1,0 +1,2 @@
+# Q1. What is Linux?
+## Ans:- Linux is a free and open-source Unix-like operating system kernel. It forms the core of many operating systems known as Linux distributions (distros), which include additional software and utilities to create a complete operating system. It is known for its stability, security, and flexibility, making it popular for servers, desktops, and embedded systems.
