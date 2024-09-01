@@ -28,3 +28,18 @@
  Ans:- /etc/resolv.conf: This file is used for DNS configuration. It contains the IP addresses of DNS servers that the system queries to resolve domain names to IP addresses.
 
 /etc/hosts: This file maps hostnames to IP addresses. It is used to resolve hostnames before querying DNS servers.
+
+## Ques. What is SSH? How we can connect to a remote server via SSH.
+Ans:- SSH (Secure Shell) is a network protocol used to securely access and manage remote systems. To connect to a remote server via SSH, you use the command 'ssh username@hostname', where username is your account on the remote server, and hostname is the server's IP address or Server's Hostname.
+
+## Ques. Which command is used to check the size of file or directory?
+Ans:- The du (disk usage) command is used to check the size of directories and files. For example, du -sh filename provides a summary of the file size in a human-readable format.
+
+## Ques. Which command is used to count the number of characters in a file?
+Ans:- The wc (word count) command can be used to count characters. For example, wc -m filename counts the number of characters in the file.
+
+## Ques. VIM Editor Modes?
+Ans: Normal Mode: Default mode for navigation and manipulation of text.
+Insert Mode: For inserting text into the document. Entered by pressing i from normal mode.
+Visual Mode: For selecting text. Entered by pressing v from normal mode.
+Command-Line Mode: For executing commands. Entered by pressing : from normal mode.
