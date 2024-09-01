@@ -21,4 +21,5 @@
 
 ##  A process ID is a unique identifier assigned by the operating system to each process when it is created.
 
-# Ques. 
+# Ques. Name the first process that is started by the kernel in Linux and what is its process id?
+## Ans:- The first process started by the kernel is init (or systemd in modern systems), with a process ID (PID) of 1.
