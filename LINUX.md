@@ -73,14 +73,23 @@ Ans:- The ps command is used to list running processes. For a more comprehensive
 
 ## Ques. Tell me some commands with their usecase?
 Ans:- ls: Lists directory contents.
-cd: Changes the current directory.
-cp: Copies files or directories.
-mv: Moves or renames files or directories.
-rm: Removes files or directories.
-chmod: Changes file permissions.
-chown: Changes file ownership.
-find: Searches for files and directories.
-tar: Archives files.
-df: Displays disk space usage.
-free: Shows memory usage.
 
+cd: Changes the current directory.
+
+cp: Copies files or directories.
+
+mv: Moves or renames files or directories.
+
+rm: Removes files or directories.
+
+chmod: Changes file permissions.
+
+chown: Changes file ownership.
+
+find: Searches for files and directories.
+
+tar: Archives files.
+
+df: Displays disk space usage.
+
+free: Shows memory usage.
