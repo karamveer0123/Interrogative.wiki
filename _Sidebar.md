@@ -1,1 +1,1 @@
-Some Linux Interview Questions.
+Interview Questions.
