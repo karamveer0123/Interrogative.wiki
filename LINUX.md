@@ -23,3 +23,7 @@
 
 # Ques. Name the first process that is started by the kernel in Linux and what is its process id?
 ## Ans:- The first process started by the kernel is init (or systemd in modern systems), with a process ID (PID) of 1.
+
+# Ques. Why /etc/resolv.conf and /etc/hosts files are used?
+### Ans:- /etc/resolv.conf: This file is used for DNS configuration. It contains the IP addresses of DNS servers that the system queries to resolve domain names to IP addresses.
+/etc/hosts: This file maps hostnames to IP addresses. It is used to resolve hostnames before querying DNS servers.
