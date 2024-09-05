@@ -69,5 +69,92 @@ The git pull command is used to fetch and merge changes from the remote reposito
 The command git push is used to transfer the commits or pushing the content from the local repository to the remote repository. The command is used after a local repository has been modified, and the modifications are to be shared with the remote team members.
 
 • **git log**
-The git log command shows the order of the commit history for a repository.
- The command helps in understanding the state of the current branch by showing the commits that lead to this state.
+The git log command shows the order of the commit history for a repository. The command helps in understanding the state of the current branch by showing the commits that lead to this state.
+
+## Git Merge vs. Git Rebase
+
+**Git Merge**:
+- **Purpose**: Integrates changes from one branch into another.
+- **Process**: Combines the histories of the branches involved. A merge commit is created to record the integration, preserving the history of both branches.
+- **Use Case**: Suitable for preserving the complete history of changes and when working with feature branches that need to be integrated into a main branch.
+- **Example**: If you’re on the `main` branch and want to merge changes from a `feature` branch, you would use:
+  ```bash
+  git checkout main
+  git merge feature
+  ```
+
+**Git Rebase**:
+- **Purpose**: Reapplies commits from one branch onto another, effectively rewriting history.
+- **Process**: Takes the commits from the current branch and replays them on top of another branch. This creates a linear history, as if the commits were made sequentially on the new branch.
+- **Use Case**: Useful for keeping a clean, linear project history and avoiding merge commits. Commonly used before merging feature branches into the main branch.
+- **Example**: To rebase `feature` branch onto `main`, you would:
+  ```bash
+  git checkout feature
+  git rebase main
+  ```
+
+### Git Pull vs. Git Fetch
+
+**Git Fetch**:
+- **Purpose**: Retrieves updates from a remote repository without integrating them into your working branch. It updates your remote-tracking branches.
+- **Process**: Downloads new commits, files, and references from the remote repository but doesn’t change your local working branch.
+- **Use Case**: Useful when you want to see changes in the remote repository without altering your local branch.
+- **Example**:
+  ```bash
+  git fetch origin
+  ```
+
+**Git Pull**:
+- **Purpose**: Retrieves updates from a remote repository and integrates them into your current branch.
+- **Process**: Essentially performs a `git fetch` followed by a `git merge`. It updates your local branch with the latest changes from the remote repository.
+- **Use Case**: Suitable when you want to synchronize your local branch with the remote branch immediately.
+- **Example**:
+  ```bash
+  git pull origin main
+  ```
+
+### Git Config
+
+**Git Config**:
+- **Purpose**: Configures Git settings for your repository or user account.
+- **Scope**: Can be set globally (for the user), locally (for a repository), or system-wide.
+- **Common Configurations**: User name, email address, editor preferences, and merge strategies.
+- **Example**: To set your global user name and email:
+  ```bash
+  git config --global user.name "Your Name"
+  git config --global user.email "your.email@example.com"
+  ```
+
+### Git Clone vs. Git Mirror
+
+**Git Clone**:
+- **Purpose**: Creates a copy of an existing Git repository. It copies all the files, history, and branches.
+- **Use Case**: Generally used to create a new working copy of a repository to work on locally.
+- **Example**:
+  ```bash
+  git clone https://github.com/user/repo.git
+  ```
+
+**Git Mirror**:
+- **Purpose**: Creates a bare repository that is an exact duplicate of another repository, including all refs and branches. It is used for mirroring repositories, especially for backups or migrating repositories between servers.
+- **Use Case**: Ideal for setting up a complete replica of a repository.
+- **Example**:
+  ```bash
+  git clone --mirror https://github.com/user/repo.git
+  ```
+
+### Command to Push Committed Code to Git Repo
+
+To push committed code to a remote Git repository, use the `git push` command. This uploads your local commits to the remote repository.
+
+- **Basic Command**: Push changes from your local branch to the remote branch with the same name.
+  ```bash
+  git push origin branch-name
+  ```
+
+- **Example**: If you’re pushing changes to the `main` branch:
+  ```bash
+  git push origin main
+  ```
+
+This command will push your local commits to the remote repository, making them available to other collaborators.
