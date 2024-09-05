@@ -38,10 +38,10 @@
     - AWS IAM (Identity and Access Management)
 
 ## Types of Load Balancers:
-    **Classic Load Balancer (CLB)**
-    **Application Load Balancer (ALB)**
-    **Network Load Balancer (NLB)**
-    **Gateway Load Balancer (GWLB)**
+    - Classic Load Balancer (CLB)
+    - Application Load Balancer (ALB)
+    - Network Load Balancer (NLB)
+    - Gateway Load Balancer (GWLB)
 
 ## Difference between Classic & Application Load Balancer:
     - **Classic Load Balancer (CLB)**: Operates at both the request level (Layer 7) and connection level (Layer 4). It is suitable for simple load balancing needs and supports basic TCP/HTTP/HTTPS load balancing.
